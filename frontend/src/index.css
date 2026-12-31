@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+html {
+    font-size: 18px;
+    /* default is 16px — try 17px, 18px, or 19px */
+}
